@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keerthana Selvaraj portfolio</title>
+<meta name="claude:search" content="A professional data analytics portfolio for a QA automation lead moving into analytics. A statement hero with proof cards, skills columns, a flagship forecasting project with metrics, featured project cards and tabs that open full case studies with an interactive cholera map, forecast charts and before-and-after views, plus experience and a contact form, in slate and steel blue.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f9,#0f1724);--bg2:light-dark(#edf1f6,#141f31);--card:light-dark(#ffffff,#162236);--ink:light-dark(#0f172a,#e9eef7);--ink2:light-dark(#334155,#c2cfdf);--mute:light-dark(#64748b,#9badc3);--line:light-dark(#d7e0ea,#2a3c57);--primary:light-dark(#1e3a5f,#9bbce2);--accent:light-dark(#3f6f9f,#86a9d0);--ok:light-dark(#0f766e,#2bb4a8);--green:var(--primary);--gold:light-dark(#9fbfe0,#40577b);--tint:light-dark(#edf1f6,#1d2a3f);--sh:0 6px 16px light-dark(#0f172a14,#00000059);--sh2:0 12px 28px light-dark(#0f172a1f,#0000006b);--sans:Manrope,"Avenir Next","Segoe UI","Helvetica Neue",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--sans);overflow-x:clip}body.lock{overflow:hidden}
+h1,h2,h3{font-family:var(--sans);line-height:1.25;margin:0;color:var(--ink)}h1{font-weight:800}h2{font-weight:750;font-size:clamp(26px,3vw,34px)}h3{font-weight:650;font-size:19px}
+p{margin:0 0 12px;max-width:66ch;color:var(--ink2)}a{color:var(--accent)}img{max-width:100%;display:block}
+.w{max-width:1160px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:80px;scroll-behavior:smooth}
+.mute{color:var(--mute)}.small{font-size:14px}.lab{font:700 13px var(--sans);color:var(--accent);margin:0 0 8px;letter-spacing:.04em}
+button{font:600 14px var(--sans);cursor:pointer;color:inherit}
+:focus-visible{outline:none;box-shadow:0 0 0 3px light-dark(#1e3a5f55,#9bbce266);border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--primary);color:#fff;padding:10px 14px;z-index:3000}.skip:focus{left:8px}
+.btnp,.btns{display:inline-flex;align-items:center;font:700 15px var(--sans);padding:12px 22px;border-radius:999px;text-decoration:none;transition:transform .15s,box-shadow .25s;min-height:44px}
+.btnp{background:linear-gradient(135deg,#1e3a5f,#3f6f9f);color:#fff;box-shadow:var(--sh)}.btns{border:1.5px solid var(--line);color:var(--ink);background:var(--card)}
+.btnp:hover,.btns:hover{transform:translateY(-2px);box-shadow:var(--sh2)}
+.tag{display:inline-block;font:600 12.5px var(--sans);padding:3px 10px;border-radius:999px;background:var(--bg2);color:var(--ink2);border:1px solid var(--line)}
+.rise{opacity:0;transform:translateY(24px);transition:opacity .6s ease-out,transform .6s ease-out}.rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rise{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<style>
+nav.top{position:sticky;top:0;z-index:900;height:72px;display:flex;align-items:center;background:light-dark(#f4f6f9cc,#0f1724cc);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav.top .w{display:flex;align-items:center;gap:16px;width:100%}
+nav.top .logo{font:800 18px var(--sans);color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
+nav.top .scroll{display:flex;gap:2px;font-size:14.5px;font-weight:600}
+nav.top .scroll a{color:var(--ink2);text-decoration:none;padding:8px 12px;border-radius:999px}
+nav.top .scroll a:hover,nav.top .scroll a.on{background:var(--card);color:var(--primary);box-shadow:0 1px 2px #0f172a0f}
+.ic{display:grid;place-items:center;width:40px;height:40px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--primary)}
+#prog{height:2px;background:var(--accent);width:0;position:absolute;left:0;bottom:-1px}
+@media(max-width:700px){nav.top .scroll{display:none}}
+</style>
+<nav class="top" aria-label="Main"><div class="w"><a class="logo" href="#home">Keerthana Selvaraj</a>
+<div class="scroll" id="nav"><a href="#home">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+<a class="ic" href="#contact" aria-label="Email Keerthana"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+</div><div id="prog"></div></nav>
+
+<style>
+.hero{padding:80px 0 40px;background:linear-gradient(180deg,light-dark(#f9fbfe,#122038),light-dark(#edf2f8,#16273f))}
+.kick{display:inline-block;font:700 13.5px var(--sans);color:var(--primary);background:var(--card);border:1px solid var(--line);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+.hero h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;letter-spacing:-.025em;max-width:19ch}
+.hero h1 span{background:linear-gradient(135deg,#1e3a5f,#3f6f9f);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-theme=dark] .hero h1 span{background:linear-gradient(135deg,#9bbce2,#7395bd);-webkit-background-clip:text;background-clip:text}
+.hero .lead{font-size:clamp(17px,1.6vw,19px);margin:20px 0 0;max-width:58ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:52px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 20px;box-shadow:var(--sh);transition:transform .25s,box-shadow .25s}
+.pc:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
+.pc .n{font:800 28px/1 var(--sans);color:var(--primary);letter-spacing:-.02em}
+.pc h3{font-size:16.5px;margin:12px 0 6px}.pc p{font-size:14.5px;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:30px;font-size:14.5px;color:var(--ink2)}
+.meta b{color:var(--ink)}
+.strip{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.strip span:first-child{font:700 13px var(--sans);color:var(--mute);margin-right:6px}
+.strip .tool{font:700 14px var(--sans);color:var(--ink2);background:var(--card);border:1px solid var(--line);padding:8px 14px;border-radius:10px}
+@media(max-width:860px){.proof{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero" id="home"><div class="w">
+<span class="kick">QA Automation Lead · Business Analytics</span>
+<h1>I turn data into <span>decisions people can trust.</span></h1>
+<p class="lead">Ten years of building test automation taught me to validate everything. Now I bring that rigour to analytics: clean data, tested models and clear visual stories.</p>
+<div class="cta"><a class="btnp" href="#projects">View projects</a><a class="btns" href="#contact">Get in touch</a></div>
+<div class="proof">
+<div class="pc rise"><div class="n">2.03%</div><h3>Forecasts, measured</h3><p>Five models tested on 12 unseen months; the best missed by about 2%.</p></div>
+<div class="pc rise"><div class="n">10 yrs</div><h3>Test automation, at scale</h3><p>Built a Java and Selenium framework and automated UI and API testing as a QA lead.</p></div>
+<div class="pc rise"><div class="n">6</div><h3>Data stories people act on</h3><p>Scrollytelling, interactive maps, infographics and forecasts from public data.</p></div>
+</div>
+<div class="meta"><span><b>Education:</b> Business Analytics graduate program, Ontario Tech University</span><span><b>Looking for:</b> Data analyst and business intelligence roles</span></div>
+<div class="strip"><span>Built with</span><span class="tool">Python</span><span class="tool">pandas</span><span class="tool">statsmodels</span><span class="tool">scikit-learn</span><span class="tool">folium</span><span class="tool">Java</span><span class="tool">Selenium</span><span class="tool">Flourish</span><span class="tool">Datawrapper</span><span class="tool">Canva</span></div>
+</div></header>
+
+<style>
+section.sec{padding:72px 0}
+.shead{margin-bottom:28px}.shead p{margin-top:8px}
+.skc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sk3{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:var(--sh)}
+.sk3 h3{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.sk3 h3 i{width:10px;height:10px;border-radius:3px;background:var(--accent)}
+.sk3 dl{margin:0}.sk3 dt{font:700 13px var(--sans);color:var(--mute);margin-top:12px}.sk3 dt:first-child{margin-top:0}
+.sk3 dd{margin:4px 0 0;font-size:14.5px;color:var(--ink2)}
+@media(max-width:900px){.skc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="skills"><div class="w">
+<div class="shead"><p class="lab">SKILLS</p><h2>What I work with</h2></div>
+<div class="skc">
+<div class="sk3 rise"><h3><i></i>Data &amp; analytics</h3><dl><dt>Analysis</dt><dd>Python, pandas, NumPy</dd><dt>Modelling</dt><dd>statsmodels, scikit-learn, time-series forecasting (exponential smoothing, Holt-Winters)</dd><dt>Evaluation</dt><dd>Train and test splits, MAPE, MAE, MSE</dd></dl></div>
+<div class="sk3 rise"><h3><i></i>Quality engineering</h3><dl><dt>Automation</dt><dd>Java, Selenium, test automation framework design</dd><dt>Testing</dt><dd>UI testing, API testing, test strategy and planning</dd><dt>Leadership</dt><dd>QA team lead, stakeholder reporting</dd></dl></div>
+<div class="sk3 rise"><h3><i></i>Visualization</h3><dl><dt>Charts</dt><dd>Matplotlib, Flourish, Datawrapper</dd><dt>Maps</dt><dd>folium, rasterio, heatmaps</dd><dt>Storytelling</dt><dd>Scrollytelling, storyboards, infographics, Canva</dd></dl></div>
+</div>
+</div></section>
+
+<style>
+#projects{background:var(--bg2);border-block:1px solid var(--line)}
+.flag{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:0;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--sh2)}
+.flag .tx{padding:clamp(22px,3.4vw,38px)}
+.flag .kk{font:700 12.5px var(--sans);color:var(--ok);letter-spacing:.04em;margin-bottom:10px}
+.flag h3{font-size:clamp(22px,2.4vw,28px);font-weight:750;line-height:1.2}
+.flag p{margin:12px 0 0;font-size:15.5px}
+.fm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0}
+.fm div{background:var(--bg2);border-radius:10px;padding:12px}
+.fm b{display:block;font:800 22px/1.1 var(--sans);color:var(--primary)}.fm span{font-size:12.5px;color:var(--mute);line-height:1.35;display:block;margin-top:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.fcta{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:22px}
+.fcta a.l{font-weight:700;text-decoration:none}
+.flag .im{background:var(--bg2);display:flex;align-items:center;justify-content:center;padding:22px;border-left:1px solid var(--line)}
+.flag .im img{border-radius:10px;box-shadow:var(--sh);background:#fff;transition:transform .25s}.flag:hover .im img{transform:scale(1.02)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.fc{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh);transition:transform .25s,box-shadow .25s;text-decoration:none;color:inherit}
+.fc:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
+.fc .fph{aspect-ratio:16/10;overflow:hidden;background:var(--bg2)}.fc .fph img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .25s}.fc:hover .fph img{transform:scale(1.02)}
+.fc .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.fc .k{font:700 12.5px var(--sans);color:var(--mute)}
+.fc p{font-size:14.5px;margin:0}
+.fc .more{margin-top:auto;font-weight:700;color:var(--accent)}
+.mw{margin-top:44px}
+.tabs{display:inline-flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px;margin:12px 0 18px;flex-wrap:wrap}
+.tabs button{border:0;background:none;padding:9px 16px;border-radius:999px;min-height:40px;color:var(--ink2)}
+.tabs button[aria-selected=true]{background:var(--primary);color:#fff}
+:root[data-theme=dark] .tabs button[aria-selected=true]{color:#0f1724}
+.oc{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-decoration:none;color:inherit;transition:box-shadow .25s}
+.oc:hover{box-shadow:var(--sh)}
+.oc img{width:120px;height:84px;object-fit:cover;object-position:top;border-radius:8px;background:var(--bg2)}
+.oc p{margin:4px 0 0;font-size:14.5px}.oc .go{font-weight:700;color:var(--accent);white-space:nowrap}
+@media(max-width:900px){.flag{grid-template-columns:minmax(0,1fr)}.flag .im{border-left:0;border-top:1px solid var(--line)}.feat{grid-template-columns:minmax(0,1fr)}.fm{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.oc{grid-template-columns:84px minmax(0,1fr)}.oc img{width:84px;height:64px}.oc .go{display:none}}
+</style>
+<section class="sec" id="projects"><div class="w">
+<div class="shead"><p class="lab">PROJECTS</p><h2>Selected work</h2><p>Each project opens into a short case study: context, my role, process and outcome.</p></div>
+
+<article class="flag rise">
+<div class="tx">
+<div class="kk">FLAGSHIP PROJECT · BUSINESS ANALYTICS</div>
+<h3>Forecasting the 2026 Christmas grocery basket</h3>
+<p>Can past prices predict what a family of four will pay for Christmas groceries? I tested five forecasting models on Statistics Canada prices and validated them on twelve months they had never seen.</p>
+<div class="fm"><div><b>$95.73</b><span>December 2026 forecast</span></div><div><b>2.03%</b><span>average error in testing</span></div><div><b>5</b><span>models compared</span></div><div><b>117</b><span>months of price data</span></div></div>
+<div class="tags"><span class="tag">Python</span><span class="tag">statsmodels</span><span class="tag">Holt-Winters</span><span class="tag">Model validation</span><span class="tag">Team project</span></div>
+<div class="fcta"><a class="btnp" href="#case-basket">Read the case study</a><a class="l" href="#case-basket">See the redesigned charts →</a></div>
+</div>
+<div class="im"><img src="img/ba_before_forecast.png" alt="Monthly Christmas basket cost from 2017 to 2026 rising from about 58 to 96 dollars"></div>
+</article>
+
+<div class="feat">
+<a class="fc rise" href="#case-snow"><div class="fph"><img src="img/a2_map.jpg" alt="Cholera map with heatmap of deaths and water pumps" loading="lazy"></div><div class="bd"><span class="k">Assignment 2 · Python redesign</span><h3>John Snow's cholera map, rebuilt</h3><p>A zoomable heatmap that makes the Broad Street cluster obvious.</p><div class="tags"><span class="tag">Python</span><span class="tag">folium</span><span class="tag">Geospatial</span></div><span class="more">Read more →</span></div></a>
+<a class="fc rise" href="#case-waitlisted"><div class="fph"><img src="img/a1_p01.png" alt="Waitlisted storyboard cover" loading="lazy"></div><div class="bd"><span class="k">Assignment 1 · Storyboard</span><h3>Waitlisted: childcare in Canada</h3><p>A newcomer family's search for childcare, told in six data chapters.</p><div class="tags"><span class="tag">Storytelling</span><span class="tag">StatCan</span><span class="tag">Canva</span></div><span class="more">Read more →</span></div></a>
+<a class="fc rise" href="#case-newcomer"><div class="fph"><img src="img/a4_full.png" alt="New Canadian Challenge scrollytelling page" loading="lazy"></div><div class="bd"><span class="k">Assignment 4 · Team feature</span><h3>The New Canadian Challenge</h3><p>How AI may reshape newcomer jobs and income in Ontario.</p><div class="tags"><span class="tag">Team of 5</span><span class="tag">Flourish</span><span class="tag">Datawrapper</span></div><span class="more">Read more →</span></div></a>
+</div>
+
+<div class="mw">
+<h3>More work</h3>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="t1">Visual design</button><button role="tab" aria-selected="false" data-t="t2">In-class work</button></div>
+<div class="tabp" id="t1" role="tabpanel"><a class="oc" href="#case-gold"><img src="img/a3_infographic.png" alt=""><div><span class="small mute">Assignment 3 · Persuasive infographic</span><h3>The price of fear: why gold keeps setting records</h3><p>Record gold prices linked to the news behind them, in three iterations.</p></div><span class="go">Case study →</span></a></div>
+<div class="tabp" id="t2" role="tabpanel" hidden><a class="oc" href="#case-sketch"><img src="img/ic_sketch_mod.jpg" alt=""><div><span class="small mute">In-class tutorial · Peer sketch, modified</span><h3>A week in the life of a classmate</h3><p>A hand-drawn week, reorganised so it reads at a glance.</p></div><span class="go">Case study →</span></a></div>
+</div>
+</div></section>
+
+<style>
+.xp{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;box-shadow:var(--sh);margin-bottom:16px}
+.job .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.job .when{font-size:14px;color:var(--mute)}
+.job ul{margin:10px 0 12px;padding-left:18px;font-size:15px;color:var(--ink2)}.job li{margin-bottom:4px}
+@media(max-width:860px){.xp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="experience"><div class="w xp">
+<div><p class="lab">EXPERIENCE</p><h2>Where I come from</h2><p style="margin-top:10px">A decade of building reliable test automation now shapes how I clean, check and validate data.</p></div>
+<div>
+<div class="job rise"><div class="top"><h3>QA Automation Lead</h3><span class="when">Software quality engineering · 10 years</span></div>
+<ul><li>Designed and developed a test automation framework in Java and Selenium.</li><li>Automated UI and API testing to catch defects before release.</li><li>Led QA work from test strategy and planning to reporting results to stakeholders.</li></ul>
+<div class="tags"><span class="tag">Java</span><span class="tag">Selenium</span><span class="tag">UI testing</span><span class="tag">API testing</span><span class="tag">Leadership</span></div></div>
+<div class="job rise"><div class="top"><h3>Business Analytics, graduate program</h3><span class="when">Ontario Tech University · in progress</span></div>
+<ul><li>Coursework in business analytics, forecasting, and visualization and storytelling.</li><li>Projects in Python forecasting, geospatial mapping and data storytelling.</li></ul></div>
+</div>
+</div></section>
+
+<style>
+#contact{background:var(--bg2);border-top:1px solid var(--line)}
+.ctg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:start}
+#cf{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:var(--sh);display:grid;gap:14px}
+#cf label{font:700 13.5px var(--sans);display:grid;gap:6px}
+#cf input,#cf textarea{font:16px var(--sans);padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+#cf textarea{min-height:120px;resize:vertical}
+#cf button{justify-self:start;border:0}
+.direct{margin-top:18px;font-size:15px}.direct b{display:block;font-size:17px;color:var(--primary);word-break:break-all}
+#copy{margin-top:10px;border:1.5px solid var(--line);background:var(--card);padding:9px 16px;border-radius:999px;min-height:44px}
+footer{padding:26px 0;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:860px){.ctg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="contact"><div class="w ctg">
+<div><p class="lab">CONTACT</p><h2>Contact me</h2><p style="margin-top:10px">Open to data analyst, business intelligence and analytics QA roles. I would be glad to hear from you.</p>
+<div class="direct"><span class="mute">Prefer direct email?</span><b>keerthanaselvaraj1104@gmail.com</b><button id="copy">Copy address</button></div></div>
+<form id="cf"><label>Your name<input name="n" required autocomplete="name"></label><label>Your email<input name="e" type="email" required autocomplete="email"></label><label>Your message<textarea name="m" required></textarea></label><button class="btnp" type="submit">Send message</button><a id="cfgo" hidden></a><p id="cfnote" class="small mute" style="margin:0" aria-live="polite"></p></form>
+</div></section>
+<footer><div class="w">© 2026 Keerthana Selvaraj · Visualization and Storytelling portfolio, Ontario Tech University</div></footer>
+
+<style>
+#ov{position:fixed;inset:0;z-index:1500;background:var(--bg);overflow-y:auto;display:none;outline:none}
+#ov.on{display:block;animation:pin .4s ease}
+@keyframes pin{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.ovbar{position:sticky;top:0;z-index:5;height:64px;display:flex;align-items:center;background:light-dark(#f4f6f9e6,#0f1724e6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.ovbar .w{display:flex;align-items:center;gap:16px;width:100%}
+#ovClose{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 16px;min-height:44px}
+#ovT{font-weight:700;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ov .proj{padding:40px 0 64px;border:0;background:none}
+#ov h2{font-size:clamp(26px,3.2vw,36px);font-weight:800;letter-spacing:-.02em}
+#ov .lab{text-transform:uppercase}
+#ov .crpo{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh)}
+#ov .crpo dt{color:var(--primary)}
+#ov .btn{background:linear-gradient(135deg,#1e3a5f,#3f6f9f);color:#fff;border-radius:999px;padding:12px 22px}
+#ov .refl{border-left-color:var(--accent);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px}
+#ov .refl b{color:var(--primary)}
+#ov .panel{background:var(--card);border-radius:14px;box-shadow:var(--sh)}
+#ov .seg button[aria-pressed=true],#ov .mapbar button[aria-pressed=true]{background:var(--primary);color:#fff;border-color:var(--primary)}
+:root[data-theme=dark] #ov .seg button[aria-pressed=true],:root[data-theme=dark] #ov .mapbar button[aria-pressed=true]{color:#0f1724}
+#ov .big{color:var(--primary)}
+#ov .mr.best .f{background:var(--primary);color:#fff}
+</style>
+<div id="ov" tabindex="-1" role="region" aria-label="Case study"><div class="ovbar"><div class="w"><button id="ovClose">← All projects</button><span id="ovT"></span></div></div>
+<style>
+.proj{padding:52px 0;border-top:1px solid var(--line)}
+.proj:nth-of-type(even){background:var(--tint)}
+.ph{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px;margin-bottom:22px;align-items:start}
+.crpo{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:6px 14px;font-size:15px;margin:0;padding:16px 18px;background:var(--tint);border-radius:6px}
+.crpo dt{font-weight:600;color:var(--green)}.crpo dd{margin:0}
+.refl{margin-top:20px;padding:12px 16px;border-left:3px solid var(--green);background:var(--tint);font-size:15px;border-radius:0 4px 4px 0}
+.refl b{color:var(--green);margin-right:6px}
+.btn{display:inline-block;font:600 15px var(--sans);color:var(--bg);background:var(--green);padding:12px 18px;text-decoration:none;border-radius:4px;margin-top:18px}
+.btn:hover{opacity:.9}
+.zoom{cursor:zoom-in}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:3px;background:var(--bg);margin-bottom:14px;flex-wrap:wrap}
+.seg button{border:0;background:none;padding:9px 16px;border-radius:99px;min-height:40px}
+.seg button[aria-pressed=true]{background:var(--green);color:var(--bg)}
+.cap{font-size:13.5px;color:var(--mute);margin-top:6px}
+@media(max-width:860px){.ph{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<style>
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gal figure{margin:0;flex:0 0 min(84%,560px);scroll-snap-align:start}
+.gal img{border:1px solid var(--line);width:100%;border-radius:4px}
+.gal figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
+.galbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.galbar .ctl{display:flex;gap:8px}
+.galbar button{width:44px;height:44px;border:1px solid var(--line);background:var(--card);font-size:18px;border-radius:4px}
+#g1n{font:600 14px var(--sans);color:var(--mute)}
+</style>
+<article class="proj case" id="case-waitlisted" data-t="Waitlisted: childcare in Canada" hidden><div class="w">
+<div class="ph">
+<div><p class="lab">Assignment 1 · Scrollytelling storyboard</p><h2>Waitlisted: childcare in Canada, told by a bunny family</h2></div>
+<dl class="crpo"><dt>Context</dt><dd>Newcomer families face long childcare waitlists and rising fees.</dd><dt>My role</dt><dd>Solo: research, writing, charts, illustration</dd><dt>Process</dt><dd>Statistics Canada and CCPA data, six story chapters, charts in Canva</dd><dt>Outcome</dt><dd>13-frame storyboard ending in a five-step plan for parents</dd></dl>
+</div>
+<div class="galbar"><span id="g1n">Frame 1 of 13</span><div class="ctl"><button data-d="-1" aria-label="Previous frame">‹</button><button data-d="1" aria-label="Next frame">›</button></div></div>
+<div class="gal" id="g1" tabindex="0" aria-label="Waitlisted frames, use the arrow keys"></div>
+<p class="refl"><b>What I learned</b>One chart per story beat keeps a policy topic personal, and one colour code across every chart saves the reader from re-reading legends.</p>
+<a class="btn" href="https://www.canva.com/d/4ypG2YkQvdGOjUg">View the storyboard in Canva</a>
+</div></article>
+
+<style>
+#map{height:min(68vh,540px);border:1px solid var(--line);background:#f1f5f9;z-index:1;border-radius:6px}
+.mapbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.mapbar .tg{display:flex;flex-wrap:wrap;gap:8px}
+.mapbar button{border:1px solid var(--line);background:var(--card);padding:9px 14px;min-height:44px;border-radius:99px}
+.mapbar button[aria-pressed=true]{background:var(--green);color:var(--bg);border-color:var(--green)}
+#mapnote{font-size:13.5px;color:var(--mute)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+.duo figure{margin:0}.duo img{border:1px solid var(--line);background:#fff;border-radius:4px}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="proj case" id="case-snow" data-t="John Snow's cholera map, rebuilt" hidden><div class="w">
+<div class="ph">
+<div><p class="lab">Assignment 2 · Visualization redesign in Python</p><h2>John Snow's 1854 cholera map, rebuilt so the pattern finds you</h2><p class="mute" style="margin-top:12px">Try it: zoom in, hover a pump, switch the layers.</p></div>
+<dl class="crpo"><dt>Context</dt><dd>Snow's map proved the Broad Street pump caused the outbreak, but readers had to hunt for the cluster.</dd><dt>My role</dt><dd>Solo</dd><dt>Process</dt><dd>Georeferenced the map with rasterio, added a folium heatmap, measured distance to the nearest pump</dd><dt>Outcome</dt><dd>An interactive map where the cluster is obvious, plus two new charts</dd></dl>
+</div>
+<div class="mapbar"><div class="tg"><button id="tHeat" aria-pressed="true">Death heatmap</button><button id="tPump" aria-pressed="true">Water pumps</button><button id="tBroad">Zoom to Broad St.</button><button id="tReset">Reset view</button></div><span id="mapnote">Loading map…</span></div>
+<div id="map" role="application" aria-label="Interactive cholera map of Soho, 1854"></div>
+<div class="duo">
+<figure><img class="zoom" src="img/a2_daily.png" alt="Line chart of daily cholera deaths in Soho, 1854"><figcaption class="cap">Daily deaths over time</figcaption></figure>
+<figure><img class="zoom" src="img/a2_distance.png" alt="Histogram of deaths by distance to the nearest pump"><figcaption class="cap">Deaths by distance to the nearest pump</figcaption></figure>
+</div>
+<p class="refl"><b>What I learned</b>A heatmap over the original map shows the cluster in seconds, and distance-to-pump turns a visual hunch into a number.</p>
+</div></article>
+
+<style>
+.gold{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:44px;align-items:start}
+.gold img{border:1px solid var(--line);width:100%;max-width:320px;border-radius:4px}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}
+.stat b{display:block;font:700 clamp(26px,3vw,34px)/1 var(--sans);color:var(--green)}
+.stat span{font-size:13.5px;color:var(--mute)}
+@media(max-width:760px){.gold{grid-template-columns:minmax(0,1fr)}.gold img{margin:0 auto}}
+</style>
+<article class="proj case" id="case-gold" data-t="The price of fear" hidden><div class="w gold">
+<figure style="margin:0"><img class="zoom" src="img/a3_infographic.png" alt="The Price of Fear infographic about record gold prices"><figcaption class="cap">Click to enlarge</figcaption></figure>
+<div>
+<p class="lab">Assignment 3 · Persuasive infographic</p><h2>The price of fear: why gold keeps setting records</h2>
+<div class="stat"><div><b>+44%</b><span>gold price, 2024 to 2025</span></div><div><b>53</b><span>record highs in 2025</span></div><div><b>8 of 11</b><span>crashes where gold rose</span></div></div>
+<dl class="crpo"><dt>Context</dt><dd>Gold hit record after record in 2025 as news turned uncertain.</dd><dt>My role</dt><dd>Solo</dd><dt>Process</dt><dd>Three iterations, from a hand sketch to Canva, using World Gold Council and LBMA data</dd><dt>Outcome</dt><dd>A one-page argument: when trust falls, gold rises</dd></dl>
+<p class="refl"><b>What I learned</b>One big number per section makes an argument scannable.</p>
+<a class="btn" href="https://www.canva.com/d/QYexlG8phDj-cld">View the infographic in Canva</a>
+</div></div></article>
+
+<style>
+.nc{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:40px}
+.strip{border:1px solid var(--line);align-self:start;border-radius:4px}
+.key{display:flex;gap:18px;font-size:13px;color:var(--mute);margin-top:10px}.key i{display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--green)}.key i.l{background:var(--gold)}
+.sk .r{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;align-items:center;margin:6px 0;font-size:14.5px}
+.sk .b{height:12px;background:var(--green);margin:2px 0;transition:width .8s;border-radius:0 2px 2px 0}.sk .b.l{background:var(--gold)}
+.sk .b i{font:600 12px var(--sans);font-style:normal;margin-left:calc(100% + 6px);white-space:nowrap;line-height:12px;display:block}
+@media(max-width:760px){.nc{grid-template-columns:minmax(0,1fr)}.strip{display:none}}
+</style>
+<article class="proj case" id="case-newcomer" data-t="The New Canadian Challenge" hidden><div class="w nc"><div>
+<div class="ph" style="grid-template-columns:minmax(0,1fr)">
+<div><p class="lab">Assignment 4 · Team scrollytelling feature</p><h2>The New Canadian Challenge: AI and the jobs newcomers land in</h2></div>
+<dl class="crpo"><dt>Context</dt><dd>AI is reshaping the occupations many Ontario newcomers depend on.</dd><dt>My role</dt><dd>One of five team members</dd><dt>Process</dt><dd>Statistics Canada occupation and AI-exposure data, Flourish and Datawrapper charts, a Canva scrollytelling page</dd><dt>Outcome</dt><dd>A six-chapter feature following Arjun, a fictional analyst starting over</dd></dl>
+</div>
+<h3>Jobs that protect income ask for about twice the skills</h3>
+<div class="key"><span><i></i>AI-augmented roles</span><span><i class="l"></i>High-displacement roles</span></div>
+<div class="sk" id="skillbars"></div>
+<p class="small mute">Average skill level required, 0 to 5. Recreated from the team's chart. Team: Tameem Basha Syed, Keerthana Selvaraj, Taskin Khanom Romana, Sathvika Mattepu, Yashwanth Reddy Chanangara.</p>
+<p class="refl"><b>What I learned</b>A composite character makes occupation-level data easy to follow.</p>
+<a class="btn" href="https://www.canva.com/d/_64GAVaNaTq2BA_">Open the page in Canva</a>
+</div>
+<img class="strip zoom" src="img/a4_full.png" alt="Full-length preview of the scrollytelling page">
+</div></article>
+
+<style>
+.big{font:700 clamp(48px,6.5vw,80px)/.95 var(--sans);color:var(--green);letter-spacing:-.03em}
+.bk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:36px;align-items:center;margin:4px 0 22px}
+.bk ul{margin:0;padding-left:18px}.bk li{margin-bottom:4px}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:20px;margin-top:18px}
+.why{font-size:14.5px;color:var(--mute);margin:10px 0 0}.why b{color:var(--ink)}
+#fc{width:100%;height:330px;display:block}
+#fc text{font:12px var(--sans);fill:var(--mute)}#fc .v{font-weight:600;fill:var(--ink)}
+#fctip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font:600 13px var(--sans);padding:6px 10px;opacity:0;transition:opacity .15s;white-space:nowrap;border-radius:3px}
+.mr{display:grid;grid-template-columns:13em minmax(0,1fr);gap:12px;align-items:center;margin:8px 0;font-size:14.5px}
+.mr .t{height:26px;background:var(--tint);border-radius:3px}
+.mr .f{height:100%;background:#94a3b8;transition:width .6s;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;font:600 13px var(--sans);color:#fff;white-space:nowrap;border-radius:3px}
+.mr.best .f{background:var(--green);color:var(--bg)}.mr.best span{font-weight:600}
+.ba-img{border:1px solid var(--line);background:#fff;max-height:400px;width:auto;margin:0 auto}
+@media(max-width:860px){.bk{grid-template-columns:minmax(0,1fr)}.mr{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<article class="proj case" id="case-basket" data-t="Forecasting the 2026 Christmas basket" hidden><div class="w">
+<div class="ph">
+<div><p class="lab">Business Analytics project · Forecasting (MBAI 5100)</p><h2>What will Christmas groceries cost in 2026?</h2></div>
+<dl class="crpo"><dt>Context</dt><dd>Can past prices predict the cost of a ten-item Christmas basket for a family of four?</dd><dt>My role</dt><dd>Forecasting for Group 5: models, validation, prediction (report Section 5)</dd><dt>Process</dt><dd>Five exponential smoothing models on Statistics Canada prices, trained on 105 months, tested on 12 unseen months</dd><dt>Outcome</dt><dd>A validated forecast for December 2026</dd></dl>
+</div>
+<div class="bk">
+<div><div class="big">$95.73</div><p class="mute" style="margin-top:8px">forecast basket cost, December 2026</p></div>
+<ul><li><b>+4.2%</b> on last Christmas, <b>+53%</b> on 2017</li><li>Likely range <b>$94–98</b>, from a 2% average error in testing</li><li>For retailers: promote beef and chicken in December</li></ul>
+</div>
+<p class="small mute" style="margin:0">Modified output: I redesigned both of my forecasting charts for a non-technical reader. Switch to compare with the version I submitted.</p>
+<div class="panel">
+<div class="seg" role="group" aria-label="Forecast chart version"><button data-p="f" data-v="a" aria-pressed="true">Redesign</button><button data-p="f" data-v="b" aria-pressed="false">As submitted</button></div>
+<div data-pane="f-a"><h3>December basket cost, 2017 to 2026</h3><p class="small mute" style="margin:0">Hover or tap a bar. The light bar is the forecast, with its likely range.</p>
+<div style="position:relative"><svg id="fc" role="img" aria-label="December basket cost by year, rising from 62.45 dollars in 2017 to a forecast of 95.73 dollars in 2026"></svg><div id="fctip"></div></div></div>
+<div data-pane="f-b" hidden><img class="ba-img zoom" src="img/ba_before_forecast.png" alt="Original line chart of monthly basket cost with three forecast points at the edge"></div>
+<p class="why"><b>What changed:</b> Decembers only, the forecast clearly marked, and its range shown.</p>
+</div>
+<div class="panel">
+<div class="seg" role="group" aria-label="Model chart version"><button data-p="m" data-v="a" aria-pressed="true">Redesign</button><button data-p="m" data-v="b" aria-pressed="false">As submitted</button></div>
+<div data-pane="m-a"><h3>Best model: Holt-Winters Multiplicative</h3>
+<div class="seg" role="group" aria-label="Error measure" style="margin-top:12px"><button data-m="mape" aria-pressed="true">Average miss (%)</button><button data-m="mae" aria-pressed="false">Average miss ($)</button><button data-m="mse" aria-pressed="false">Squared error</button></div>
+<div id="models"></div><p class="small mute" style="margin:6px 0 0">Test period October 2025 to September 2026; lower is better.</p></div>
+<div data-pane="m-b" hidden><img class="ba-img zoom" src="img/ba_before_models.png" alt="Original grouped bar chart of MSE, MAE and MAPE on one axis"></div>
+<p class="why"><b>What changed:</b> models ranked, one error measure at a time, winner highlighted.</p>
+</div>
+<p class="refl"><b>What I learned</b>Testing on unseen months made the model choice objective, just like a test suite. The limit: past prices cannot foresee shocks such as tariffs.</p>
+</div></article>
+
+<style>
+#sketch .pair{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+#sketch .vw img{border:1px solid var(--line);background:#fff;width:100%;max-height:620px;object-fit:contain;border-radius:4px}
+@media(max-width:860px){#sketch .pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="proj case" id="case-sketch" data-t="A week in the life" hidden><div class="w pair">
+<div>
+<p class="lab">In-class tutorial · Peer sketch, modified</p><h2>A week in the life of a classmate</h2>
+<dl class="crpo" style="margin-top:18px"><dt>Context</dt><dd>Interview a classmate and sketch their week on one page.</dd><dt>My role</dt><dd>Solo, hand-drawn</dd><dt>Process</dt><dd>Walking routes, a workout bar chart and a favourites map; then reorganised for the portfolio</dd><dt>Outcome</dt><dd>Walking and workout side by side, headings and short findings, a cleaner scan</dd></dl>
+<p class="refl"><b>What I learned</b>Lining up two measures on one day axis makes the comparison effortless.</p>
+</div>
+<div class="vw">
+<div class="seg" role="group" aria-label="Sketch version"><button data-p="s" data-v="a" aria-pressed="true">Modified</button><button data-p="s" data-v="b" aria-pressed="false">Original</button></div>
+<div data-pane="s-a"><img class="zoom" src="img/ic_sketch_mod.jpg" alt="Modified sketch: walking and workout drawings side by side with typed headings and key findings"></div>
+<div data-pane="s-b" hidden><img class="zoom" src="img/ic_sketch.jpg" alt="Original hand-drawn week in the life sketch"></div>
+</div>
+</div></article>
+
+</div>
+
+<style>
+#lb{position:fixed;inset:0;background:#0f1724ee;z-index:2000;display:none;align-items:center;justify-content:center;padding:24px}
+#lb.on{display:flex}
+#lb img{max-width:96vw;max-height:86vh;background:#fff;border-radius:4px}
+#lb button{position:absolute;top:14px;right:14px;width:48px;height:48px;border:0;background:#fff;color:#0f172a;font-size:22px;border-radius:50%}
+#lb p{position:absolute;bottom:10px;left:0;right:0;text-align:center;color:#dbe3ef;font-size:14px;margin:0 auto}
+</style>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button aria-label="Close">×</button><img alt=""><p></p></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+const caps=['Title frame','Chapter 1: Arrival','Children under 3, by parents\' status','Chapter 2: The line','Average wait for a space: 17 months','Chapter 3: The other doors','Where children aged 0 to 5 spend their days','Chapter 4: The bills','One family\'s month in Toronto','Chapter 5: Rewind','Daily infant fee by province, 2026','Chapter 6: Your turn','Your childcare plan checklist'];
+const g=$('#g1');
+g.innerHTML=caps.map((c,i)=>`<figure><img class="zoom" src="img/a1_p${String(i+1).padStart(2,'0')}.png" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+const step=d=>g.scrollBy({left:d*g.querySelector('figure').offsetWidth,behavior:'smooth'});
+$$('.galbar button').forEach(b=>b.onclick=()=>step(+b.dataset.d));
+g.onkeydown=e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();step(e.key=='ArrowRight'?1:-1)}};
+g.onscroll=()=>{const f=g.querySelector('figure');$('#g1n').textContent=`Frame ${Math.min(13,Math.round(g.scrollLeft/(f.offsetWidth+14))+1)} of 13`};
+
+$$('.seg button[data-p]').forEach(b=>b.onclick=()=>{const p=b.dataset.p;$$(`.seg button[data-p="${p}"]`).forEach(x=>x.setAttribute('aria-pressed',x==b));$$(`[data-pane^="${p}-"]`).forEach(x=>x.hidden=x.dataset.pane!=p+'-'+b.dataset.v);if(p=='f')drawFc()});
+
+const SK=[['Digital literacy',3.67,1.83],['Systems analysis',4.39,2.26],['Critical thinking',4.42,2.32],['Problem solving',4.35,2.24],['Writing',4.06,2.20]];
+$('#skillbars').innerHTML=SK.map(s=>`<div class="r"><span>${s[0]}</span><div style="padding-right:3em"><div class="b" data-w="${s[1]/5*100}" style="width:0"><i>${s[1].toFixed(2)}</i></div><div class="b l" data-w="${s[2]/5*100}" style="width:0"><i>${s[2].toFixed(2)}</i></div></div></div>`).join('');
+const grow=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$('#skillbars .b').forEach(b=>b.style.width=b.dataset.w+'%');grow.disconnect()}}),{threshold:.2});grow.observe($('#skillbars'));
+
+const M=[['Holt-Winters Multiplicative',2.03,1.91,6.83],['Holt-Winters Additive',2.15,2.03,7.41],['Holt (version 1)',3.01,2.83,12.00],['Holt (version 2)',3.57,3.24,15.13],['Simple Exponential Smoothing',4.87,4.61,29.51]];
+const fm={mape:v=>v.toFixed(2)+'%',mae:v=>'$'+v.toFixed(2),mse:v=>v.toFixed(2)};
+const drawM=k=>{const i={mape:1,mae:2,mse:3}[k],mx=Math.max(...M.map(r=>r[i]));$('#models').innerHTML=M.map((r,j)=>`<div class="mr${j==0?' best':''}"><span>${r[0]}</span><div class="t"><div class="f" style="width:${Math.max(12,r[i]/mx*100)}%">${fm[k](r[i])}</div></div></div>`).join('')};
+drawM('mape');
+$$('.seg button[data-m]').forEach(b=>b.onclick=()=>{$$('.seg button[data-m]').forEach(x=>x.setAttribute('aria-pressed',x==b));drawM(b.dataset.m)});
+
+const D=[[2017,62.45],[2018,66.94],[2019,69.80],[2020,73.08],[2021,77.74],[2022,84.95],[2023,85.99],[2024,84.74],[2025,91.83],[2026,95.73]];
+const svg=$('#fc'),tip=$('#fctip'),NS='http://www.w3.org/2000/svg';
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;svg.appendChild(e);return e}
+function drawFc(){
+ const W=svg.clientWidth;if(!W)return;const H=330,L=44,R=12,T=56,B=30;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML='';
+ const y=v=>T+(H-T-B)*(1-v/110),bw=(W-L-R)/D.length,gr=css('--green')||'#1d4ed8',gd=css('--gold')||'#93c5fd',ln=css('--line')||'#e2e8f0',ink=css('--ink')||'#0f172a';
+ [0,25,50,75,100].forEach(v=>{el('line',{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:ln});el('text',{x:L-8,y:y(v)+4,'text-anchor':'end'},'$'+v)});
+ D.forEach(([yr,v],i)=>{const x=L+i*bw+bw*.18,w=bw*.64,f=yr==2026;
+  const r=el('rect',{x,y:y(v),width:w,height:y(0)-y(v),fill:f?gd:gr,rx:2,tabindex:0});
+  const show=()=>{tip.textContent=f?'Dec 2026 forecast: $95.73 (likely $94–98)':`Dec ${yr}: $${v.toFixed(2)}`;tip.style.left=Math.min(W-230,Math.max(0,x-40))+'px';tip.style.top=(y(v)-42)+'px';tip.style.opacity=1};
+  r.onmouseenter=show;r.onfocus=show;r.onclick=show;r.onmouseleave=r.onblur=()=>tip.style.opacity=0;
+  el('text',{x:x+w/2,y:H-10,'text-anchor':'middle'},bw<44?String(yr).slice(2):yr);
+  if(f){const cx=x+w/2;[[97.64,93.82]].forEach(([a,b])=>{el('line',{x1:cx,x2:cx,y1:y(a),y2:y(b),stroke:ink,'stroke-width':2});[a,b].forEach(q=>el('line',{x1:cx-8,x2:cx+8,y1:y(q),y2:y(q),stroke:ink,'stroke-width':2}))});
+   el('text',{x:x+w,y:T-26,'text-anchor':'end',class:'v'},'$95.73 forecast');el('text',{x:x+w,y:T-10,'text-anchor':'end'},'+4.2% vs 2025')}
+  if(i==0&&W>520)el('text',{x,y:y(v)-8,class:'v'},'$62.45');
+  if(yr==2025&&W>520)el('text',{x:x+w/2,y:y(v)-8,'text-anchor':'middle',class:'v'},'$91.83');
+ });
+}
+new ResizeObserver(drawFc).observe(svg);
+
+$('#copy').onclick=async e=>{try{await navigator.clipboard.writeText('keerthanaselvaraj1104@gmail.com');e.target.textContent='Copied'}catch(_){e.target.textContent='Select the address above'}};
+
+const lb=$('#lb');
+document.addEventListener('click',e=>{const i=e.target.closest('img.zoom');if(i){lb.querySelector('img').src=i.src;lb.querySelector('img').alt=i.alt;lb.querySelector('p').textContent=i.alt;lb.classList.add('on');lb.querySelector('button').focus()}});
+const close=()=>lb.classList.remove('on');lb.onclick=e=>{if(e.target!=lb.querySelector('img'))close()};document.addEventListener('keydown',e=>{if(e.key=='Escape')close()});
+
+const links=$$('#nav a');
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['home','skills','projects','experience','contact'].forEach(id=>spy.observe(document.getElementById(id)));
+addEventListener('scroll',()=>{const h=document.documentElement;$('#prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+
+const S=51.50884318868751,Wd=-0.14449377248403095,N=51.517137829914795,E=-0.13032664717908843;
+const PUMPS=[[51.513341,-0.136668,'Broad St.'],[51.513876,-0.139586,'Crown Chapel'],[51.514906,-0.139671,'Gt Marlborough'],[51.512354,-0.13163,'Dean St.'],[51.512139,-0.133594,'So Soho'],[51.511542,-0.135919,'Briddle St.'],[51.510019,-0.133962,'Coventry St.'],[51.511295,-0.138199,'Warwick']];
+const note=$('#mapnote');
+try{
+ const map=L.map('map',{zoomSnap:.25,scrollWheelZoom:false,attributionControl:false}).fitBounds([[S,Wd],[N,E]]);
+ const home=map.getBounds();window._map=map;window._home=[[S,Wd],[N,E]];
+ L.imageOverlay('img/snow_base.jpg',[[S,Wd],[N,E]],{alt:'John Snow 1854 map of Soho'}).addTo(map);
+ map.setMaxBounds([[S-.003,Wd-.004],[N+.003,E+.004]]);
+ const pumps=L.layerGroup(PUMPS.map(p=>L.circleMarker([p[0],p[1]],{radius:p[2]=='Broad St.'?11:8,color:'#fff',weight:2,fillColor:p[2]=='Broad St.'?'#dc2626':'#1d4ed8',fillOpacity:1}).bindTooltip(p[2]+' pump',{direction:'top'}))).addTo(map);
+ let heat=null;
+ fetch('heat.json').then(r=>r.json()).then(d=>{heat=L.heatLayer(d,{radius:22,blur:18,maxZoom:18}).addTo(map);pumps.eachLayer(l=>l.bringToFront());note.textContent=d.length+' death records · zoom with + and −'}).catch(()=>note.textContent='Heatmap could not load');
+ const tog=(b,lay)=>{const on=b.getAttribute('aria-pressed')!='true';b.setAttribute('aria-pressed',on);on?lay().addTo(map):map.removeLayer(lay())};
+ $('#tHeat').onclick=e=>heat&&tog(e.currentTarget,()=>heat);
+ $('#tPump').onclick=e=>tog(e.currentTarget,()=>pumps);
+ $('#tBroad').onclick=()=>map.flyTo([51.51334,-0.13667],18);
+ $('#tReset').onclick=()=>map.flyToBounds(home);
+}catch(err){note.textContent='Showing a still image of the map';$('#map').innerHTML='<img src="img/a2_map.jpg" alt="Cholera map with heatmap and pumps" style="width:100%;height:100%;object-fit:cover;border-radius:6px">';$$('.mapbar .tg button').forEach(b=>b.disabled=true)}
+
+/* reveal */
+const ro2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro2.unobserve(e.target)}}),{threshold:.12});
+$$('.rise').forEach((n,i)=>{n.style.transitionDelay=(i%3)*80+'ms';ro2.observe(n)});
+/* case-study router */
+const ov=$('#ov'),ovT=$('#ovT');let lastY=0;
+function route(){const h=location.hash.slice(1);const c=h.startsWith('case-')&&document.getElementById(h);
+ $$('.case').forEach(x=>x.hidden=x!==c);
+ if(c){if(!ov.classList.contains('on'))lastY=scrollY;ov.classList.add('on');document.body.classList.add('lock');ovT.textContent=c.dataset.t||'';ov.scrollTop=0;
+  if(h=='case-snow'&&window._map)setTimeout(()=>{_map.invalidateSize();_map.fitBounds(_home)},60);
+  if(h=='case-basket')setTimeout(drawFc,60);ov.focus()}
+ else if(ov.classList.contains('on')){ov.classList.remove('on');document.body.classList.remove('lock');scrollTo(0,lastY)}}
+addEventListener('hashchange',route);route();
+$('#ovClose').onclick=()=>{history.replaceState(null,'','#projects');route();document.getElementById('projects').scrollIntoView()};
+document.addEventListener('keydown',e=>{if(e.key=='Escape'&&ov.classList.contains('on')&&!$('#lb').classList.contains('on'))$('#ovClose').click()});
+
+/* tabs */
+$$('.tabs button').forEach(b=>b.onclick=()=>{$$('.tabs button').forEach(x=>x.setAttribute('aria-selected',x==b));$$('.tabp').forEach(p=>p.hidden=p.id!=b.dataset.t)});
+
+/* contact form */
+$('#cf').onsubmit=e=>{e.preventDefault();const f=e.target,sub=encodeURIComponent('Portfolio enquiry from '+f.n.value),body=encodeURIComponent(f.m.value+'\n\n'+f.n.value+' ('+f.e.value+')');const a=$('#cfgo');a.href=`mailto:keerthanaselvaraj1104@gmail.com?subject=${sub}&body=${body}`;a.hidden=false;a.click();$('#cfnote').textContent='Your email app should open with the message ready. If it does not, write to keerthanaselvaraj1104@gmail.com.'};
+}
+</script>
+</body>
+</html>
