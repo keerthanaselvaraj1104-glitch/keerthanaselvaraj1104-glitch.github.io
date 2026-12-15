@@ -115,6 +115,7 @@ section.sec{padding:72px 0}
 .fcta{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:22px}
 .fcta a.l{font-weight:700;text-decoration:none}
 .flag .im{background:var(--bg2);display:flex;align-items:center;justify-content:center;padding:22px;border-left:1px solid var(--line)}
+.viz{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;width:100%;box-shadow:var(--sh)}.viz .vt{font-weight:700;color:var(--ink);margin:0 0 8px;font-size:15.5px}.vk{display:flex;gap:16px;font-size:12.5px;color:var(--mute);margin-bottom:6px}.vk i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--primary)}.vk i.l{background:#9fbfe0}.viz .r{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;align-items:center;margin:7px 0;font-size:13.5px}.viz .b{height:10px;border-radius:0 3px 3px 0;background:var(--primary);margin:2px 0;transition:width .8s}.viz .b.l{background:#9fbfe0}.viz .b i{font:700 11.5px var(--sans);font-style:normal;margin-left:calc(100% + 6px);white-space:nowrap;line-height:10px;display:block}.viz .vs{font-size:12.5px;color:var(--mute);margin:8px 0 0}
 .flag .im img{border-radius:10px;box-shadow:var(--sh);background:#fff;transition:transform .25s}.flag:hover .im img{transform:scale(1.02)}
 .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
 .fc{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh);transition:transform .25s,box-shadow .25s;text-decoration:none;color:inherit}
@@ -141,27 +142,33 @@ section.sec{padding:72px 0}
 
 <article class="flag rise">
 <div class="tx">
-<div class="kk">FLAGSHIP PROJECT · BUSINESS ANALYTICS</div>
-<h3>Forecasting the 2026 Christmas grocery basket</h3>
-<p>Can past prices predict what a family of four will pay for Christmas groceries? I tested five forecasting models on Statistics Canada prices and validated them on twelve months they had never seen.</p>
-<div class="fm"><div><b>$95.73</b><span>December 2026 forecast</span></div><div><b>2.03%</b><span>average error in testing</span></div><div><b>5</b><span>models compared</span></div><div><b>117</b><span>months of price data</span></div></div>
-<div class="tags"><span class="tag">Python</span><span class="tag">statsmodels</span><span class="tag">Holt-Winters</span><span class="tag">Model validation</span><span class="tag">Team project</span></div>
-<div class="fcta"><a class="btnp" href="#case-basket">Read the case study</a><a class="l" href="#case-basket">See the redesigned charts →</a></div>
+<div class="kk">FLAGSHIP PROJECT · DATA STORYTELLING</div>
+<h3>The New Canadian Challenge: AI and the jobs newcomers land in</h3>
+<p>A data-journalism scrollytelling page on how AI may change newcomer employment and income in Ontario, told through Arjun, a fictional analyst starting over in a new country.</p>
+<div class="fm"><div><b>20</b><span>newcomer occupations analysed</span></div><div><b>2×</b><span>skills gap between AI-augmented and at-risk jobs</span></div><div><b>68.2%</b><span>of Ontario job-service clients left for a job</span></div><div><b>6</b><span>story chapters</span></div></div>
+<div class="tags"><span class="tag">Scrollytelling</span><span class="tag">Flourish</span><span class="tag">Datawrapper</span><span class="tag">Statistics Canada</span><span class="tag">Team of 5</span></div>
+<div class="fcta"><a class="btnp" href="#case-newcomer">Read the case study</a><a class="l" href="https://www.canva.com/d/_64GAVaNaTq2BA_">Open the live page →</a></div>
 </div>
-<div class="im"><img src="img/ba_before_forecast.png" alt="Monthly Christmas basket cost from 2017 to 2026 rising from about 58 to 96 dollars"></div>
+<div class="im"><div class="viz" aria-label="Average skill level: AI-augmented roles need about twice the skills of high-displacement roles">
+<p class="vt">Jobs that protect income ask for about twice the skills</p>
+<div class="vk"><span><i></i>AI-augmented</span><span><i class="l"></i>High displacement</span></div>
+<div id="flagbars"></div>
+<p class="vs">Average skill level required, 0 to 5</p>
+</div></div>
 </article>
 
 <div class="feat">
-<a class="fc rise" href="#case-snow"><div class="fph"><img src="img/a2_map.jpg" alt="Cholera map with heatmap of deaths and water pumps" loading="lazy"></div><div class="bd"><span class="k">Assignment 2 · Python redesign</span><h3>John Snow's cholera map, rebuilt</h3><p>A zoomable heatmap that makes the Broad Street cluster obvious.</p><div class="tags"><span class="tag">Python</span><span class="tag">folium</span><span class="tag">Geospatial</span></div><span class="more">Read more →</span></div></a>
-<a class="fc rise" href="#case-waitlisted"><div class="fph"><img src="img/a1_p01.png" alt="Waitlisted storyboard cover" loading="lazy"></div><div class="bd"><span class="k">Assignment 1 · Storyboard</span><h3>Waitlisted: childcare in Canada</h3><p>A newcomer family's search for childcare, told in six data chapters.</p><div class="tags"><span class="tag">Storytelling</span><span class="tag">StatCan</span><span class="tag">Canva</span></div><span class="more">Read more →</span></div></a>
-<a class="fc rise" href="#case-newcomer"><div class="fph"><img src="img/a4_full.png" alt="New Canadian Challenge scrollytelling page" loading="lazy"></div><div class="bd"><span class="k">Assignment 4 · Team feature</span><h3>The New Canadian Challenge</h3><p>How AI may reshape newcomer jobs and income in Ontario.</p><div class="tags"><span class="tag">Team of 5</span><span class="tag">Flourish</span><span class="tag">Datawrapper</span></div><span class="more">Read more →</span></div></a>
+<a class="fc rise" href="#case-basket"><div class="fph"><img src="img/ba_before_forecast.png" alt="Christmas basket cost 2017 to 2026" loading="lazy" style="object-fit:contain;background:#fff"></div><div class="bd"><span class="k">Business Analytics · Forecasting</span><h3>Forecasting the 2026 Christmas basket</h3><p>Five models tested on unseen months; the best missed by about 2%. Forecast: $95.73.</p><div class="tags"><span class="tag">Python</span><span class="tag">statsmodels</span><span class="tag">Forecasting</span></div><span class="more">Read more →</span></div></a>
+<a class="fc rise" href="#case-snow"><div class="fph"><img src="img/a2_map.jpg" alt="Cholera map with heatmap of deaths and water pumps" loading="lazy"></div><div class="bd"><span class="k">Python · Visualization redesign</span><h3>John Snow's cholera map, rebuilt</h3><p>A zoomable heatmap that makes the Broad Street cluster obvious.</p><div class="tags"><span class="tag">Python</span><span class="tag">folium</span><span class="tag">Geospatial</span></div><span class="more">Read more →</span></div></a>
+<a class="fc rise" href="#case-waitlisted"><div class="fph"><img src="img/a1_p01.png" alt="Waitlisted storyboard cover" loading="lazy"></div><div class="bd"><span class="k">Data storytelling · Storyboard</span><h3>Waitlisted: childcare in Canada</h3><p>A newcomer family's search for childcare, told in six data chapters.</p><div class="tags"><span class="tag">Storytelling</span><span class="tag">StatCan</span><span class="tag">Canva</span></div><span class="more">Read more →</span></div></a>
+
 </div>
 
 <div class="mw">
 <h3>More work</h3>
 <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="t1">Visual design</button><button role="tab" aria-selected="false" data-t="t2">In-class work</button></div>
-<div class="tabp" id="t1" role="tabpanel"><a class="oc" href="#case-gold"><img src="img/a3_infographic.png" alt=""><div><span class="small mute">Assignment 3 · Persuasive infographic</span><h3>The price of fear: why gold keeps setting records</h3><p>Record gold prices linked to the news behind them, in three iterations.</p></div><span class="go">Case study →</span></a></div>
-<div class="tabp" id="t2" role="tabpanel" hidden><a class="oc" href="#case-sketch"><img src="img/ic_sketch_mod.jpg" alt=""><div><span class="small mute">In-class tutorial · Peer sketch, modified</span><h3>A week in the life of a classmate</h3><p>A hand-drawn week, reorganised so it reads at a glance.</p></div><span class="go">Case study →</span></a></div>
+<div class="tabp" id="t1" role="tabpanel"><a class="oc" href="#case-gold"><img src="img/a3_infographic.png" alt=""><div><span class="small mute">Persuasive infographic</span><h3>The price of fear: why gold keeps setting records</h3><p>Record gold prices linked to the news behind them, in three iterations.</p></div><span class="go">Case study →</span></a></div>
+<div class="tabp" id="t2" role="tabpanel" hidden><a class="oc" href="#case-sketch"><img src="img/ic_sketch_mod.jpg" alt=""><div><span class="small mute">Peer sketch · hand-drawn</span><h3>A week in the life of a classmate</h3><p>A hand-drawn week, reorganised so it reads at a glance.</p></div><span class="go">Case study →</span></a></div>
 </div>
 </div></section>
 
@@ -257,7 +264,7 @@ footer{padding:26px 0;font-size:14px;color:var(--mute);border-top:1px solid var(
 </style>
 <article class="proj case" id="case-waitlisted" data-t="Waitlisted: childcare in Canada" hidden><div class="w">
 <div class="ph">
-<div><p class="lab">Assignment 1 · Scrollytelling storyboard</p><h2>Waitlisted: childcare in Canada, told by a bunny family</h2></div>
+<div><p class="lab">Scrollytelling storyboard</p><h2>Waitlisted: childcare in Canada, told by a bunny family</h2></div>
 <dl class="crpo"><dt>Context</dt><dd>Newcomer families face long childcare waitlists and rising fees.</dd><dt>My role</dt><dd>Solo: research, writing, charts, illustration</dd><dt>Process</dt><dd>Statistics Canada and CCPA data, six story chapters, charts in Canva</dd><dt>Outcome</dt><dd>13-frame storyboard ending in a five-step plan for parents</dd></dl>
 </div>
 <div class="galbar"><span id="g1n">Frame 1 of 13</span><div class="ctl"><button data-d="-1" aria-label="Previous frame">‹</button><button data-d="1" aria-label="Next frame">›</button></div></div>
@@ -279,7 +286,7 @@ footer{padding:26px 0;font-size:14px;color:var(--mute);border-top:1px solid var(
 </style>
 <article class="proj case" id="case-snow" data-t="John Snow's cholera map, rebuilt" hidden><div class="w">
 <div class="ph">
-<div><p class="lab">Assignment 2 · Visualization redesign in Python</p><h2>John Snow's 1854 cholera map, rebuilt so the pattern finds you</h2><p class="mute" style="margin-top:12px">Try it: zoom in, hover a pump, switch the layers.</p></div>
+<div><p class="lab">Visualization redesign in Python</p><h2>John Snow's 1854 cholera map, rebuilt so the pattern finds you</h2><p class="mute" style="margin-top:12px">Try it: zoom in, hover a pump, switch the layers.</p></div>
 <dl class="crpo"><dt>Context</dt><dd>Snow's map proved the Broad Street pump caused the outbreak, but readers had to hunt for the cluster.</dd><dt>My role</dt><dd>Solo</dd><dt>Process</dt><dd>Georeferenced the map with rasterio, added a folium heatmap, measured distance to the nearest pump</dd><dt>Outcome</dt><dd>An interactive map where the cluster is obvious, plus two new charts</dd></dl>
 </div>
 <div class="mapbar"><div class="tg"><button id="tHeat" aria-pressed="true">Death heatmap</button><button id="tPump" aria-pressed="true">Water pumps</button><button id="tBroad">Zoom to Broad St.</button><button id="tReset">Reset view</button></div><span id="mapnote">Loading map…</span></div>
@@ -302,7 +309,7 @@ footer{padding:26px 0;font-size:14px;color:var(--mute);border-top:1px solid var(
 <article class="proj case" id="case-gold" data-t="The price of fear" hidden><div class="w gold">
 <figure style="margin:0"><img class="zoom" src="img/a3_infographic.png" alt="The Price of Fear infographic about record gold prices"><figcaption class="cap">Click to enlarge</figcaption></figure>
 <div>
-<p class="lab">Assignment 3 · Persuasive infographic</p><h2>The price of fear: why gold keeps setting records</h2>
+<p class="lab">Persuasive infographic</p><h2>The price of fear: why gold keeps setting records</h2>
 <div class="stat"><div><b>+44%</b><span>gold price, 2024 to 2025</span></div><div><b>53</b><span>record highs in 2025</span></div><div><b>8 of 11</b><span>crashes where gold rose</span></div></div>
 <dl class="crpo"><dt>Context</dt><dd>Gold hit record after record in 2025 as news turned uncertain.</dd><dt>My role</dt><dd>Solo</dd><dt>Process</dt><dd>Three iterations, from a hand sketch to Canva, using World Gold Council and LBMA data</dd><dt>Outcome</dt><dd>A one-page argument: when trust falls, gold rises</dd></dl>
 <p class="refl"><b>What I learned</b>One big number per section makes an argument scannable.</p>
@@ -320,7 +327,7 @@ footer{padding:26px 0;font-size:14px;color:var(--mute);border-top:1px solid var(
 </style>
 <article class="proj case" id="case-newcomer" data-t="The New Canadian Challenge" hidden><div class="w nc"><div>
 <div class="ph" style="grid-template-columns:minmax(0,1fr)">
-<div><p class="lab">Assignment 4 · Team scrollytelling feature</p><h2>The New Canadian Challenge: AI and the jobs newcomers land in</h2></div>
+<div><p class="lab">Team scrollytelling feature</p><h2>The New Canadian Challenge: AI and the jobs newcomers land in</h2></div>
 <dl class="crpo"><dt>Context</dt><dd>AI is reshaping the occupations many Ontario newcomers depend on.</dd><dt>My role</dt><dd>One of five team members</dd><dt>Process</dt><dd>Statistics Canada occupation and AI-exposure data, Flourish and Datawrapper charts, a Canva scrollytelling page</dd><dt>Outcome</dt><dd>A six-chapter feature following Arjun, a fictional analyst starting over</dd></dl>
 </div>
 <h3>Jobs that protect income ask for about twice the skills</h3>
@@ -351,7 +358,7 @@ footer{padding:26px 0;font-size:14px;color:var(--mute);border-top:1px solid var(
 </style>
 <article class="proj case" id="case-basket" data-t="Forecasting the 2026 Christmas basket" hidden><div class="w">
 <div class="ph">
-<div><p class="lab">Business Analytics project · Forecasting (MBAI 5100)</p><h2>What will Christmas groceries cost in 2026?</h2></div>
+<div><p class="lab">Business Analytics · Time-series forecasting</p><h2>What will Christmas groceries cost in 2026?</h2></div>
 <dl class="crpo"><dt>Context</dt><dd>Can past prices predict the cost of a ten-item Christmas basket for a family of four?</dd><dt>My role</dt><dd>Forecasting for Group 5: models, validation, prediction (report Section 5)</dd><dt>Process</dt><dd>Five exponential smoothing models on Statistics Canada prices, trained on 105 months, tested on 12 unseen months</dd><dt>Outcome</dt><dd>A validated forecast for December 2026</dd></dl>
 </div>
 <div class="bk">
@@ -384,7 +391,7 @@ footer{padding:26px 0;font-size:14px;color:var(--mute);border-top:1px solid var(
 </style>
 <article class="proj case" id="case-sketch" data-t="A week in the life" hidden><div class="w pair">
 <div>
-<p class="lab">In-class tutorial · Peer sketch, modified</p><h2>A week in the life of a classmate</h2>
+<p class="lab">Peer sketch · hand-drawn, then reorganised</p><h2>A week in the life of a classmate</h2>
 <dl class="crpo" style="margin-top:18px"><dt>Context</dt><dd>Interview a classmate and sketch their week on one page.</dd><dt>My role</dt><dd>Solo, hand-drawn</dd><dt>Process</dt><dd>Walking routes, a workout bar chart and a favourites map; then reorganised for the portfolio</dd><dt>Outcome</dt><dd>Walking and workout side by side, headings and short findings, a cleaner scan</dd></dl>
 <p class="refl"><b>What I learned</b>Lining up two measures on one day axis makes the comparison effortless.</p>
 </div>
@@ -425,6 +432,7 @@ $$('.seg button[data-p]').forEach(b=>b.onclick=()=>{const p=b.dataset.p;$$(`.seg
 
 const SK=[['Digital literacy',3.67,1.83],['Systems analysis',4.39,2.26],['Critical thinking',4.42,2.32],['Problem solving',4.35,2.24],['Writing',4.06,2.20]];
 $('#skillbars').innerHTML=SK.map(s=>`<div class="r"><span>${s[0]}</span><div style="padding-right:3em"><div class="b" data-w="${s[1]/5*100}" style="width:0"><i>${s[1].toFixed(2)}</i></div><div class="b l" data-w="${s[2]/5*100}" style="width:0"><i>${s[2].toFixed(2)}</i></div></div></div>`).join('');
+$('#flagbars').innerHTML=SK.map(x=>`<div class="r"><span>${x[0]}</span><div style="padding-right:2.6em"><div class="b" style="width:${x[1]/5*100}%"><i>${x[1].toFixed(2)}</i></div><div class="b l" style="width:${x[2]/5*100}%"><i>${x[2].toFixed(2)}</i></div></div></div>`).join('');
 const grow=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$('#skillbars .b').forEach(b=>b.style.width=b.dataset.w+'%');grow.disconnect()}}),{threshold:.2});grow.observe($('#skillbars'));
 
 const M=[['Holt-Winters Multiplicative',2.03,1.91,6.83],['Holt-Winters Additive',2.15,2.03,7.41],['Holt (version 1)',3.01,2.83,12.00],['Holt (version 2)',3.57,3.24,15.13],['Simple Exponential Smoothing',4.87,4.61,29.51]];
